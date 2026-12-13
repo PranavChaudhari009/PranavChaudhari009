@@ -49,10 +49,11 @@ A machine learning project focused on predictive modeling, data analysis, model 
 
 [![Repository](https://img.shields.io/badge/View_Repository-1E293B?style=flat-square&logo=github&logoColor=FFFFFF)](https://github.com/PranavChaudhari009/Predict-LAB-)
 
+</div>
+
 ---
 
-````markdown
-## Skills
+<h2 align="center">Skills</h2>
 
 ```text
 Languages          : Python, Java, C, C++, SQL
@@ -66,7 +67,10 @@ Cloud & Deployment : AWS, Render, Vercel
 Developer Tools    : Git, GitHub, VS Code, PyCharm, Pytest, Colab, Kaggle
 CS Fundamentals    : DSA, OOP, DBMS, OS, Computer Networks
 ```
-````
+
+---
+
+<div align="center">
 
 ## GitHub Activity
 
