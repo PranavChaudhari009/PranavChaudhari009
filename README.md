@@ -53,48 +53,45 @@ A machine learning project focused on predictive modeling, data analysis, model 
 
 ## Skills
 
-### Languages
+<div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp&theme=dark" />
+**Languages**
 
-### AI / Machine Learning
+Python · Java · C · C++
 
-<img src="https://skillicons.dev/icons?i=sklearn&theme=dark" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="48" height="48" alt="NumPy" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="48" height="48" alt="Pandas" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg" width="48" height="48" alt="Streamlit" />
-<img src="https://cdn.simpleicons.org/langchain/00A67E" width="48" height="48" alt="LangChain" />
-<img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="48" height="48" alt="Gemini" />
+**AI / Machine Learning**
 
-### Backend Development
+Scikit-learn · NumPy · Pandas · NLTK · Streamlit
 
-<img src="https://skillicons.dev/icons?i=fastapi,flask,django&theme=dark" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlalchemy/sqlalchemy-original.svg" width="48" height="48" alt="SQLAlchemy" />
+**Generative AI**
 
-### Databases
+LangChain · RAG · LLMs · Embeddings · Gemini
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite&theme=dark" />
+**Backend Development**
 
-### Frontend & Desktop
+FastAPI · Flask · Django · SQLAlchemy · Alembic · REST APIs
 
-<img src="https://skillicons.dev/icons?i=html,tailwind,react,tauri&theme=dark" />
+**Databases**
 
-### Data Analysis & Visualization
+PostgreSQL · MySQL · SQLite · ChromaDB
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="48" height="48" alt="Matplotlib" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/plotly/plotly-original.svg" width="48" height="48" alt="Plotly" />
-<img src="https://cdn.simpleicons.org/scipy/8CAAE6" width="48" height="48" alt="SciPy" />
-<img src="https://cdn.simpleicons.org/kaggle/20BEFF" width="48" height="48" alt="Kaggle" />
+**Frontend & Desktop**
 
-### Tools & Cloud
+HTML5 · Tailwind CSS · React · Tauri
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm,aws,vercel,linux&theme=dark" />
+**Data Analysis & Visualization**
 
-<br/>
+Matplotlib · Seaborn · Plotly · SciPy
 
-<img src="https://cdn.simpleicons.org/googlecolab/F9AB00" width="48" height="48" alt="Google Colab" />
-<img src="https://cdn.simpleicons.org/render/46E3B7" width="48" height="48" alt="Render" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytest/pytest-original.svg" width="48" height="48" alt="Pytest" />
+**Tools & Cloud**
+
+Git · GitHub · VS Code · PyCharm · Google Colab · Kaggle · AWS · Render · Vercel · Pytest
+
+**Computer Science Fundamentals**
+
+DSA · OOP · DBMS · Operating Systems · Computer Networks
+
+</div>
 
 ---
 
