@@ -1,3 +1,5 @@
+<div align="center">
+
 # Hi, it's me Pranav.
 
 ### About Me
@@ -6,11 +8,11 @@ I build intelligent applications and scalable backend systems using **Python**, 
 
 I believe in **learning by building**, experimenting with new technologies, and creating projects that solve real-world problems.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-1E293B?style=flat-square&logo=vercel&logoColor=FFFFFF)](https://pranavchaudhari009.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-1E293B?style=flat-square&logo=vercel&logoColor=FFFFFF)](https://pranavchaudhari.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-1E293B?style=flat-square&logo=linkedin&logoColor=38BDF8)](https://www.linkedin.com/in/pranavchaudhari009/)
-[![Kaggle](https://img.shields.io/badge/Kaggle-1E293B?style=flat-square&logo=kaggle&logoColor=20BEFF)](https://www.kaggle.com/YOUR_USERNAME)
+[![Kaggle](https://img.shields.io/badge/Kaggle-1E293B?style=flat-square&logo=kaggle&logoColor=20BEFF)](https://www.kaggle.com/pranavchaudhari99)
 [![Gmail](https://img.shields.io/badge/Gmail-1E293B?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:chaudharipranav175@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-1E293B?style=flat-square&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/YOUR_USERNAME/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-1E293B?style=flat-square&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/PranavChaudhari9/)
 
 ---
 
@@ -22,7 +24,11 @@ I believe in **learning by building**, experimenting with new technologies, and 
 
 A local-first, AI-powered desktop application that transforms browsing history into searchable knowledge. It combines natural language search, Retrieval-Augmented Generation (RAG), browsing analytics, and digital wellbeing tools to help users understand and manage their digital activity.
 
-**Tech Stack:** Python, FastAPI, SQLite, SQLAlchemy, LangChain, ChromaDB, React, Tauri.
+**Tech Stack**
+
+<img src="https://skillicons.dev/icons?i=python,fastapi,sqlite,react,tauri&theme=dark" />
+
+<br/>
 
 [![Repository](https://img.shields.io/badge/View_Repository-1E293B?style=flat-square&logo=github&logoColor=FFFFFF)](https://github.com/PranavChaudhari009/AskMyHistory)
 
@@ -32,92 +38,68 @@ A local-first, AI-powered desktop application that transforms browsing history i
 
 A machine learning project focused on predictive modeling, data analysis, model evaluation, and practical experimentation with machine learning algorithms.
 
-**Tech Stack:** Python, Scikit-learn, Pandas, NumPy, Streamlit.
+**Tech Stack**
 
-[![Repository](https://img.shields.io/badge/View_Repository-1E293B?style=flat-square&logo=github&logoColor=FFFFFF)](YOUR_PREDICTLAB_REPOSITORY_URL)
+<img src="https://skillicons.dev/icons?i=python,sklearn&theme=dark" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="48" height="48" alt="Pandas" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="48" height="48" alt="NumPy" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg" width="48" height="48" alt="Streamlit" />
+
+<br/>
+
+[![Repository](https://img.shields.io/badge/View_Repository-1E293B?style=flat-square&logo=github&logoColor=FFFFFF)](https://github.com/PranavChaudhari009/Predict-LAB-)
 
 ---
 
 ## Skills
 
-**Languages**
+### Languages
 
-![Python](https://img.shields.io/badge/Python-1E293B?style=flat-square&logo=python&logoColor=3776AB)
-![Java](https://img.shields.io/badge/Java-1E293B?style=flat-square&logo=openjdk&logoColor=ED8B00)
-![C](https://img.shields.io/badge/C-1E293B?style=flat-square&logo=c&logoColor=00599C)
-![C++](https://img.shields.io/badge/C++-1E293B?style=flat-square&logo=cplusplus&logoColor=00599C)
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp&theme=dark" />
 
-**AI / Machine Learning**
+### AI / Machine Learning
 
-![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-1E293B?style=flat-square&logo=scikit-learn&logoColor=F7931E)
-![NumPy](https://img.shields.io/badge/NumPy-1E293B?style=flat-square&logo=numpy&logoColor=4DABCF)
-![Pandas](https://img.shields.io/badge/Pandas-1E293B?style=flat-square&logo=pandas&logoColor=FF69B4)
-![NLTK](https://img.shields.io/badge/NLTK-1E293B?style=flat-square&logo=python&logoColor=32CD32)
-![Streamlit](https://img.shields.io/badge/Streamlit-1E293B?style=flat-square&logo=streamlit&logoColor=FF4B4B)
+<img src="https://skillicons.dev/icons?i=sklearn&theme=dark" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="48" height="48" alt="NumPy" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="48" height="48" alt="Pandas" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg" width="48" height="48" alt="Streamlit" />
+<img src="https://cdn.simpleicons.org/langchain/00A67E" width="48" height="48" alt="LangChain" />
+<img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="48" height="48" alt="Gemini" />
 
-**Generative AI**
+### Backend Development
 
-![LangChain](https://img.shields.io/badge/LangChain-1E293B?style=flat-square&logo=langchain&logoColor=FFFFFF)
-![RAG](https://img.shields.io/badge/RAG-1E293B?style=flat-square&logoColor=FFFFFF)
-![LLMs](https://img.shields.io/badge/LLMs-1E293B?style=flat-square&logoColor=FFFFFF)
-![Embeddings](https://img.shields.io/badge/Embeddings-1E293B?style=flat-square&logoColor=FFFFFF)
-![Gemini](https://img.shields.io/badge/Gemini-1E293B?style=flat-square&logo=googlegemini&logoColor=8E75B2)
+<img src="https://skillicons.dev/icons?i=fastapi,flask,django&theme=dark" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlalchemy/sqlalchemy-original.svg" width="48" height="48" alt="SQLAlchemy" />
 
-**Backend Development**
+### Databases
 
-![FastAPI](https://img.shields.io/badge/FastAPI-1E293B?style=flat-square&logo=fastapi&logoColor=009688)
-![Flask](https://img.shields.io/badge/Flask-1E293B?style=flat-square&logo=flask&logoColor=FFFFFF)
-![Django](https://img.shields.io/badge/Django-1E293B?style=flat-square&logo=django&logoColor=92D050)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-1E293B?style=flat-square&logo=sqlalchemy&logoColor=D71F00)
-![Alembic](https://img.shields.io/badge/Alembic-1E293B?style=flat-square)
-![REST API](https://img.shields.io/badge/REST_API-1E293B?style=flat-square)
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite&theme=dark" />
 
-**Databases**
+### Frontend & Desktop
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1E293B?style=flat-square&logo=postgresql&logoColor=336791)
-![MySQL](https://img.shields.io/badge/MySQL-1E293B?style=flat-square&logo=mysql&logoColor=4479A1)
-![SQLite](https://img.shields.io/badge/SQLite-1E293B?style=flat-square&logo=sqlite&logoColor=44A9DE)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-1E293B?style=flat-square)
+<img src="https://skillicons.dev/icons?i=html,tailwind,react,tauri&theme=dark" />
 
-**Frontend & Desktop**
+### Data Analysis & Visualization
 
-![HTML5](https://img.shields.io/badge/HTML5-1E293B?style=flat-square&logo=html5&logoColor=E34F26)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1E293B?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
-![React](https://img.shields.io/badge/React-1E293B?style=flat-square&logo=react&logoColor=61DAFB)
-![Tauri](https://img.shields.io/badge/Tauri-1E293B?style=flat-square&logo=tauri&logoColor=FFC131)
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="48" height="48" alt="Matplotlib" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/plotly/plotly-original.svg" width="48" height="48" alt="Plotly" />
+<img src="https://cdn.simpleicons.org/scipy/8CAAE6" width="48" height="48" alt="SciPy" />
+<img src="https://cdn.simpleicons.org/kaggle/20BEFF" width="48" height="48" alt="Kaggle" />
 
-**Data Analysis & Visualization**
+### Tools & Cloud
 
-![Kaggle](https://img.shields.io/badge/Kaggle-1E293B?style=flat-square&logo=kaggle&logoColor=20BEFF)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-1E293B?style=flat-square&logoColor=00FF41)
-![Seaborn](https://img.shields.io/badge/Seaborn-1E293B?style=flat-square&logo=python&logoColor=7B68EE)
-![Plotly](https://img.shields.io/badge/Plotly-1E293B?style=flat-square&logo=plotly&logoColor=FFFFFF)
-![SciPy](https://img.shields.io/badge/SciPy-1E293B?style=flat-square&logo=scipy&logoColor=8CAAE6)
+<img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm,aws,vercel,linux&theme=dark" />
 
-**Tools & Cloud**
+<br/>
 
-![Git](https://img.shields.io/badge/Git-1E293B?style=flat-square&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-1E293B?style=flat-square&logo=github&logoColor=FFFFFF)
-![VS Code](https://img.shields.io/badge/VS_Code-1E293B?style=flat-square&logoColor=007ACC)
-![PyCharm](https://img.shields.io/badge/PyCharm-1E293B?style=flat-square&logo=pycharm&logoColor=21D789)
-![Google Colab](https://img.shields.io/badge/Colab-1E293B?style=flat-square&logo=googlecolab&logoColor=F9AB00)
-![Render](https://img.shields.io/badge/Render-1E293B?style=flat-square&logo=render&logoColor=46E3B7)
-![Vercel](https://img.shields.io/badge/Vercel-1E293B?style=flat-square&logo=vercel&logoColor=FFFFFF)
-![AWS](https://img.shields.io/badge/AWS-1E293B?style=flat-square&logoColor=FF9900)
-![Pytest](https://img.shields.io/badge/Pytest-1E293B?style=flat-square&logo=pytest&logoColor=FFFFFF)
-
-**Computer Science Fundamentals**
-
-![DSA](https://img.shields.io/badge/DSA-1E293B?style=flat-square)
-![Computer Networks](https://img.shields.io/badge/Computer_Networks-1E293B?style=flat-square&logo=cisco&logoColor=1BA0D7)
-![OOP](https://img.shields.io/badge/OOP-1E293B?style=flat-square)
-![Operating Systems](https://img.shields.io/badge/Operating_Systems-1E293B?style=flat-square&logo=linux&logoColor=FCC624)
-![DBMS](https://img.shields.io/badge/DBMS-1E293B?style=flat-square)
+<img src="https://cdn.simpleicons.org/googlecolab/F9AB00" width="48" height="48" alt="Google Colab" />
+<img src="https://cdn.simpleicons.org/render/46E3B7" width="48" height="48" alt="Render" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytest/pytest-original.svg" width="48" height="48" alt="Pytest" />
 
 ---
 
-<div align="center">
+## GitHub Activity
 
-![GitHub Streak](https://streak-stats.demolab.com?user=PranavChaudhari009&theme=dark&background=0F172A&ring=38BDF8&fire=FF6347&currStreakLabel=38BDF8&border=38BDF8)
+<img src="https://streak-stats.demolab.com?user=PranavChaudhari009&theme=dark&background=0F172A&ring=38BDF8&fire=FF6347&currStreakLabel=38BDF8&border=38BDF8" alt="GitHub Streak" />
 
 </div>
