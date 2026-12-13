@@ -51,49 +51,22 @@ A machine learning project focused on predictive modeling, data analysis, model 
 
 ---
 
+````markdown
 ## Skills
 
-<div align="center">
-
-**Languages**
-
-Python · Java · C · C++
-
-**AI / Machine Learning**
-
-Scikit-learn · NumPy · Pandas · NLTK · Streamlit
-
-**Generative AI**
-
-LangChain · RAG · LLMs · Embeddings · Gemini
-
-**Backend Development**
-
-FastAPI · Flask · Django · SQLAlchemy · Alembic · REST APIs
-
-**Databases**
-
-PostgreSQL · MySQL · SQLite · ChromaDB
-
-**Frontend & Desktop**
-
-HTML5 · Tailwind CSS · React · Tauri
-
-**Data Analysis & Visualization**
-
-Matplotlib · Seaborn · Plotly · SciPy
-
-**Tools & Cloud**
-
-Git · GitHub · VS Code · PyCharm · Google Colab · Kaggle · AWS · Render · Vercel · Pytest
-
-**Computer Science Fundamentals**
-
-DSA · OOP · DBMS · Operating Systems · Computer Networks
-
-</div>
-
----
+```text
+Languages          : Python, Java, C, C++, SQL
+AI & ML            : Scikit-learn, NumPy, Pandas, NLTK, Streamlit
+Generative AI      : LangChain, RAG, LLMs, Embeddings, Gemini
+Backend            : FastAPI, Flask, Django, SQLAlchemy, Alembic, REST APIs
+Databases          : PostgreSQL, MySQL, SQLite, ChromaDB
+Frontend & Desktop : HTML5, Tailwind CSS, React, Tauri
+Data & Viz         : Matplotlib, Seaborn, Plotly, SciPy
+Cloud & Deployment : AWS, Render, Vercel
+Developer Tools    : Git, GitHub, VS Code, PyCharm, Pytest, Colab, Kaggle
+CS Fundamentals    : DSA, OOP, DBMS, OS, Computer Networks
+```
+````
 
 ## GitHub Activity
 
