@@ -12,7 +12,7 @@ I believe in **learning by building**, experimenting with new technologies, and 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-1E293B?style=flat-square&logo=linkedin&logoColor=38BDF8)](https://www.linkedin.com/in/pranavchaudhari009/)
 [![Kaggle](https://img.shields.io/badge/Kaggle-1E293B?style=flat-square&logo=kaggle&logoColor=20BEFF)](https://www.kaggle.com/pranavchaudhari99)
 [![Gmail](https://img.shields.io/badge/Gmail-1E293B?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:chaudharipranav175@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-1E293B?style=flat-square&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/PranavChaudhari9/)
+
 
 ---
 
