@@ -2,7 +2,7 @@
 
 # Hi, it's me Pranav.
 
-### About Me
+### 
 
 I build intelligent applications and scalable backend systems using **Python**, **FastAPI**, and **PostgreSQL**. I'm particularly interested in **LLMs**, **RAG**, **AI agents**, and turning ideas into practical software solutions.
 
