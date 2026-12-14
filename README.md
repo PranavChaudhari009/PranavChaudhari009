@@ -18,7 +18,7 @@ I believe in **learning by building**, experimenting with new technologies, and 
 
 ## Projects
 
-### AskMyHistory — AI Browser Tracker
+### SearchSage
 
 ![Status](https://img.shields.io/badge/Currently_Building-1E293B?style=flat-square&logoColor=FFFFFF)
 
